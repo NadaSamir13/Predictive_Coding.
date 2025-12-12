@@ -1,7 +1,7 @@
 import PredictiveCoding2D as pc
 
 while True:
-    print('\nWelcome to the Vector Quantization Program')
+    print('\nWelcome to the Predictive Coding Program')
     print('1. Predictive Coding Compression\n2. Predictive Coding Decompression\n3. Quit')
     choice = input('Enter your choice: ')
 
@@ -16,4 +16,5 @@ while True:
         break
 
     else:
+
         print('Invalid choice')
